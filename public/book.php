@@ -119,7 +119,7 @@ require __DIR__ . '/../app/includes/header.php';
                 <select id="service_id" name="service_id" required>
                     <?php foreach ($services as $s): ?>
                         <option value="<?= (int) $s['id'] ?>" <?= $serviceId === (int) $s['id'] ? 'selected' : '' ?>>
-                            <?= e($s['icon'] . ' ' . $s['name']) ?>
+                            <?= e($s['name']) ?>
                         </option>
                     <?php endforeach; ?>
                 </select>

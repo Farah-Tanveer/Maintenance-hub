@@ -89,7 +89,7 @@ require __DIR__ . '/../app/includes/header.php';
                         <tbody>
                             <?php foreach ($perService as $row): ?>
                                 <tr>
-                                    <td><?= e($row['icon'] . ' ' . $row['name']) ?></td>
+                                    <td><?= e($row['name']) ?></td>
                                     <td><?= (int) $row['jobs'] ?></td>
                                     <td>Rs <?= number_format((float) $row['revenue']) ?></td>
                                 </tr>

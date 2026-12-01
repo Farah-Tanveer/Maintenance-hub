@@ -281,3 +281,19 @@ table.table {
 .bar-fill { background: var(--primary); height: 100%; border-radius: 999px; }
 .report-grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); margin-bottom: 36px; }
 .report-grid h3 { margin-top: 0; }
+
+/* Hero with a photo */
+.hero {
+    background:
+        linear-gradient(90deg, rgba(17, 94, 89, 0.93) 0%, rgba(15, 118, 110, 0.78) 45%, rgba(15, 23, 42, 0.35) 100%),
+        url('/assets/img/hero.jpg') center / cover no-repeat;
+    padding: 130px 0;
+}
+.hero h1 { text-shadow: 0 2px 12px rgba(0, 0, 0, 0.25); }
+
+@media (max-width: 640px) {
+    .hero { padding: 70px 0; background-position: 60% center; }
+}
+
+/* Cards without icons get an accent bar */
+.grid .card { border-top: 4px solid var(--primary); }

@@ -113,7 +113,7 @@ require __DIR__ . '/../app/includes/header.php';
                 <?php foreach ($bookings as $b): ?>
                     <div class="booking">
                         <div>
-                            <h3><?= e($b['icon'] . ' ' . $b['service']) ?></h3>
+                            <h3><?= e($b['service']) ?></h3>
                             <p class="meta"><?= e(date('D, j M Y', strtotime($b['booking_date']))) ?> at <?= e($b['slot']) ?></p>
                             <p><?= e(ucfirst($b['property_type'])) ?>, <?= e($b['size']) ?> &middot; Rs <?= number_format((float) $b['price']) ?></p>
                             <p>Customer: <?= e($b['customer']) ?><?= $b['customer_phone'] ? ' (' . e($b['customer_phone']) . ')' : '' ?></p>

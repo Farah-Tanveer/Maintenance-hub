@@ -107,7 +107,7 @@ require __DIR__ . '/../app/includes/header.php';
 
         <?php foreach ($services as $s): ?>
             <div class="card service-admin">
-                <h3><?= e($s['icon'] . ' ' . $s['name']) ?></h3>
+                <h3><?= e($s['name']) ?></h3>
 
                 <form method="post" action="/admin-services.php">
                     <input type="hidden" name="csrf" value="<?= e(csrf_token()) ?>">

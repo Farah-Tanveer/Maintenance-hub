@@ -31,7 +31,6 @@ require __DIR__ . '/../app/includes/header.php';
         <div class="grid">
             <?php foreach ($services as $s): ?>
                 <div class="card">
-                    <div class="icon"><?= e($s['icon']) ?></div>
                     <h3><?= e($s['name']) ?></h3>
                     <p><?= e($s['description']) ?></p>
                     <p class="price">From Rs <?= number_format((float) $s['from_price']) ?></p>

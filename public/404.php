@@ -9,7 +9,7 @@ require __DIR__ . '/../app/includes/header.php';
 <section class="section">
     <div class="container">
         <div class="card empty-state">
-            <div class="icon">🔍</div>
+            
             <h2>Page not found</h2>
             <p>The page you are looking for does not exist or has moved.</p>
             <p style="margin-top:16px;">

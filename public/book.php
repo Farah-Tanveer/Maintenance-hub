@@ -56,8 +56,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if (!$errors) {
         // The price always comes from the database, never from the form.
         $stmt = $conn->prepare(
-            'SELECT id, price FROM packages
-             WHERE service_id = ? AND property_type = ? AND size = ? AND is_active = 1'
+            'SELECT p.id, p.price FROM packages p
+             JOIN services s ON s.id = p.service_id
+             WHERE p.service_id = ? AND p.property_type = ? AND p.size = ?
+               AND p.is_active = 1 AND s.is_active = 1'
         );
         $stmt->bind_param('iss', $serviceId, $type, $size);
         $stmt->execute();
